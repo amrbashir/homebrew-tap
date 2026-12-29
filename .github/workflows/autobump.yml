@@ -2,7 +2,7 @@ name: Autobump casks
 
 on:
   schedule:
-    - cron: "20 */4 * * *"
+    - cron: "20 4 * * 1"
   workflow_dispatch:
     inputs:
       verify:
